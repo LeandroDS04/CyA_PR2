@@ -1,0 +1,6 @@
+{&,a,hola,la,ola}
+{&,1234567,234567,34567,4567,567,67,7}
+{&,elito,ito,lelito,lito,o,to}
+Error, the string does not match the alphabet
+{&}
+{&,lo,o,olo}
